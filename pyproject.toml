@@ -1,6 +1,6 @@
 [project]
 name = "refactor-cli"
-version = "0.2.0"
+version = "0.3.0"
 description = "Atomic in-repo transformation engine — composable, behavior-preserving refactor actions that don't change what the code does."
 readme = "README.md"
 license = "MIT"
